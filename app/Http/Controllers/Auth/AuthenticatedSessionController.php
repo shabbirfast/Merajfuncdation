@@ -34,7 +34,8 @@ class AuthenticatedSessionController extends Controller
 
         $request->session()->regenerate();
 
-        return redirect()->intended(RouteServiceProvider::HOME);
+        // Redirect to admin dashboard for all authenticated users
+        return redirect()->intended('/admin/dashboard');
     }
 
     /**

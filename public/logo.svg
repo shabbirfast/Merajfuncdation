@@ -1,0 +1,54 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Professional gradients -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dc2626;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#b91c1c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#991b1b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fecaca;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fca5a5;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="armsGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8fafc;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="crackGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dc2626;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#991b1b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle with subtle shadow -->
+  <circle cx="32" cy="32" r="32" fill="url(#bgGradient)"/>
+  <circle cx="32" cy="32" r="30" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  
+  <!-- Main logo elements - hugging broken heart -->
+  <g transform="translate(32, 32)">
+    
+    <!-- Broken heart with crack -->
+    <path d="M0 8C0 8 -8 2 -8 -6C-8 -10 -5.314 -12 -2 -12C0.209 -12 2.209 -10.791 4 -8C5.791 -10.791 7.791 -12 10 -12C13.314 -12 16 -9.314 16 -6C16 2 0 8 0 8Z" fill="url(#heartGradient)" stroke="rgba(220,38,38,0.4)" stroke-width="0.8"/>
+    
+    <!-- Heart crack line -->
+    <path d="M-2 -8L2 4" stroke="url(#crackGradient)" stroke-width="1.5" stroke-linecap="round"/>
+    
+    <!-- Left hugging arm -->
+    <path d="M-12 -2C-12 -2 -10 -4 -8 -2C-6 -4 -4 -2 -2 -1C-1 0 -2 2 -4 3C-6 4 -8 3 -10 1C-11 0 -12 -1 -12 -2Z" fill="url(#armsGradient)" stroke="rgba(220,38,38,0.3)" stroke-width="0.6"/>
+    
+    <!-- Right hugging arm -->
+    <path d="M12 -2C12 -2 10 -4 8 -2C6 -4 4 -2 2 -1C1 0 2 2 4 3C6 4 8 3 10 1C11 0 12 -1 12 -2Z" fill="url(#armsGradient)" stroke="rgba(220,38,38,0.3)" stroke-width="0.6"/>
+    
+    <!-- Healing bandage across the heart -->
+    <rect x="-6" y="-2" width="12" height="2" fill="#fbbf24" rx="1"/>
+    <rect x="-5.5" y="-1.5" width="11" height="1.5" fill="#f59e0b" rx="0.5"/>
+    
+    <!-- Small healing hearts around -->
+    <g opacity="0.7">
+      <path d="M-14 -6C-14 -6 -15 -7 -16 -6C-17 -7 -18 -6 -18 -5C-18 -4 -17 -3 -16 -4C-15 -3 -14 -4 -14 -6Z" fill="#fecaca"/>
+      <path d="M14 -6C14 -6 15 -7 16 -6C17 -7 18 -6 18 -5C18 -4 17 -3 16 -4C15 -3 14 -4 14 -6Z" fill="#fecaca"/>
+      <path d="M-14 6C-14 6 -15 7 -16 6C-17 7 -18 6 -18 5C-18 4 -17 3 -16 4C-15 3 -14 4 -14 6Z" fill="#fecaca"/>
+      <path d="M14 6C14 6 15 7 16 6C17 7 18 6 18 5C18 4 17 3 16 4C15 3 14 4 14 6Z" fill="#fecaca"/>
+    </g>
+  </g>
+</svg>
